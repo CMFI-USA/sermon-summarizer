@@ -20,6 +20,27 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Environment Variables
+For local dev in `.env.local` file have the following
+- Google OAuth (https://console.cloud.google.com/apis/credentials)
+
+    - GOOGLE_CLIENT_ID=xxxxxx
+    - GOOGLE_CLIENT_SECRET=xxxxxx
+
+- next-auth — generate with: openssl rand -base64 32
+    - NEXTAUTH_SECRET=change-me-to-a-random-string
+    - NEXTAUTH_URL=http://localhost:3000
+
+- Supabase (https://supabase.com/dashboard/project/YOUR_PROJECT/settings/api)
+   - SUPABASE_URL=xxxxxxx
+   - SUPABASE_SERVICE_ROLE_KEY=xxxxxxxx
+
+- Supadata (https://supadata.ai)
+   - SUPADATA_API_KEY=xxxxxx
+- Google Gemini (https://aistudio.google.com/apikey)
+   - GEMINI_API_KEY=xxxx
+
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
